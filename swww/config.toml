@@ -1,0 +1,7 @@
+[general]
+wallpaper = "/home/nucleofusion/Documents/wp1.jpg"
+
+scaling = "fill"   # "fit" or "fill", depending on how you want it scaled
+
+update_interval = 0
+

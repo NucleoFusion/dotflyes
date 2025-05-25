@@ -1,0 +1,25 @@
+import { App, Astal, Gtk, Gdk } from "astal/gtk4";
+import Left from "./Left";
+import Middle from "./Middle";
+import Right from "./Right";
+
+export default function Bar(gdkmonitor: Gdk.Monitor) {
+  const { TOP, LEFT, RIGHT } = Astal.WindowAnchor;
+
+  return (
+    <window
+      visible
+      cssClasses={["Bar"]}
+      gdkmonitor={gdkmonitor}
+      exclusivity={Astal.Exclusivity.EXCLUSIVE}
+      anchor={TOP | LEFT | RIGHT}
+      application={App}
+    >
+      <centerbox cssClasses={["centerbox"]}>
+        <Left />
+        <Middle />
+        <Right />
+      </centerbox>
+    </window>
+  );
+}
